@@ -1,0 +1,6 @@
+{
+  "name": "Twenty-One Days",
+  "description": "An interactive 21-day grape fermentation jar and tasting glass that reveals words from your collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
