@@ -4,7 +4,10 @@ import { Vineyard3DStage, type StagePhase } from './components/Vineyard3DStage';
 import { soundEngine } from './utils/sound';
 
 const TOTAL_DAYS = 21;
-const WORDS_FILE_PATH = '/assets/aistudio/words_c6d7bb1d.txt';
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const WORDS_FILE_PATH = `${BASE_URL}assets/aistudio/words_c6d7bb1d.txt`;
 
 export default function App() {
   const [phase, setPhase] = useState<StagePhase>('empty');

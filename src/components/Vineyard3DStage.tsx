@@ -276,7 +276,9 @@ export function Vineyard3DStage({
     const updateCameraDistance = (w: number, h: number) => {
       const aspect = w / Math.max(h, 1);
       camera.aspect = aspect;
-      camera.position.set(0, 2.35, aspect < 1.15 ? 9.4 : 7.4);
+      const zDist =
+        aspect < 1.15 ? Math.max(9.2, 7.6 / Math.max(aspect, 0.55)) : 7.4;
+      camera.position.set(0, 2.35, zDist);
       camera.lookAt(0, 1.25, 0);
       camera.updateProjectionMatrix();
     };
